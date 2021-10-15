@@ -8,31 +8,139 @@ Traditional Korean Alcohol Recommendation Service
 Version 1.0 (2021/10/16)
 
 ## Abstract
-In this web service, consumers who are interested in traditional liquor can get recommendations and share review about drinks. First, simple tests for knowing users' preference is provided to customer. Second, using machine learning, the web service give user recommendations. If users want to save recommendation or rate the drinks, they should sign up for web service. Third, users who has account for the web service can receive recommendation based on the user's history. Finally, customers can post reviews about drinks. 
+In our web service, consumers who are interested in traditional liquor can get recommendations and share reviews about drinks. First, simple tests to get users' preference are provided to customers. Second, using machine learning, the web service gives recommendations. Third, users who have made an account for the web service can receive recommendations based on the user's history, they can also save recommendation results and rate the drinks. Finally, customers can post reviews about the drinks.
 
 ## Customer
-Those who want to know about traditional drinks. th
-
-기본적으로는, 전통주에 관심있는 모두가 대상입니다. 그중에서도, 이전에 먹어보지 못했던, 새로운 종류의 술을 시도해보고 싶은 사람이나, 마신 술의 경험을 다른 사람과 공유하고 싶은 사람들을 특히 목표로 합니다. 
+Basically, our web service targets everyone who is interested in traditional liquor. Our web service especially aims at people who want to try new kinds of alcohol which they have never tried before or who want to share their drinking experience with other users. 
 
 ## Competitive Landscape
-There are some recommendation service. However, these services ca not recommend based on user's personal type. 
+There are some existing recommendation services. However, there are problems for users to actually use. 
 
-기존에 술을 추천해주는 서비스는 몇 있었지만, 다음과 같은 문제점들이 있었습니다.
-1. 일회성의 추천에만 그친다. 
-2. 자신이 추천받은 내용을 다른 사람과 공유하기 어렵다. 
-3. Machine Learning을 비롯한 적절한 기술을 사용하지 못하였다. 
-4. 전통주를 목표로 하기 보다는, 보다 일반적인 술의 범주에서 추천을 하였다.
+1. It is only a one-time recommendation. 
+2. It is difficult to share your recommendations with others. Users should share their recommendations manually. 
+3. Failure to use modern techniques, including machine learning. 
+4. It recommends the more general category of alcohol, rather than aiming for traditional alcohol,  
 
-그러다 보니, 하나의 완결된 사용자 경험을 제공하지 못한다는 문제점들이 있었습니다. 그러나, 이 서비스에서는 통일된 사용자 경험을 통하여, 보다 일상에 가깝게 접근 할 수 있을 것으로 기대합니다. 
+As a result, other services have failed to  provide a cohesive user experience. However, our service will be able to give a unified user experience. 
 
-## Feature 
-1. take on mind test.
-As a person who wants to try traditional alcohol
-I want to take a test
-So that the web service can give more preferable recommendation. 
+## User Story
+### User Story 1
+Feature: Taste Test
 
-2. get recommendation
-As a person who take on test, 
-I want to get recommendation
-So that I don't need to learn about liquor by trial-and-error.
+Actors: Users who need recommendation
+
+Trigger: User clicks on the ‘Start Test’ button
+
+Scenario: 
+1. The page displays a question about the taste the user wants and possible answers.
+2. User clicks an answer and moves on to the next question.
+3. Repeat 1~2 until the user answers every question.
+4. The page shows the matching alcohol.
+Acceptance Test: User should get different results, based on the answers the user has chosen.
+
+### User Story 2
+Feature: Searching Reviews 1
+
+Preconditions: Users must be logged in.
+
+Actors: Users
+
+Trigger: Users hits Search tab
+
+Scenario:
+1. The page displays a List of categories.
+2. User clicks one of the categories, then the page shows traditional alcohols included in the category.
+3. User clicks one of the alcohols, then the user is redirected to the page of the alcohols which shows the alcohol’s information and the list of reviews.
+4. User clicks one of the reviews, then the page redirects to the review page of the reviewed alcohol.
+
+Exceptions: The user is not logged in. The user clicks the search button without writing the search keyword.
+
+Acceptance Test : The correct reviews are shown by categories.
+
+### User Story 3
+Feature: Write Review
+
+Preconditions: Users must be logged in.
+
+Actors: Users
+
+Trigger: In the review list page, the user clicks on the ‘Write’ button.
+
+Scenario:
+1. The page displays a form for creating a review.
+2. The user should fill in the fields such as title, content, alcohol picture etc.
+3. The user clicks on the ‘Confirm’ button.
+4. The user is redirected to the review page the user wrote.
+
+Acceptance Test: If the user fills out all the necessary fields and clicks the ‘Confirm’ button, a review should be created based on what the user wrote.
+
+
+### User Story 4
+Feature: Searching Reviews 2
+
+Preconditions: Users must be logged in.
+
+Actors: Users
+
+Trigger: The user enters the search keyword in the search bar and clicks on the ‘search’ button.
+
+Scenario:
+1. Reviews matching the keyword are shown.
+2. The user can choose either to sort the reviews by timeline or upvotes.
+
+Acceptance Test: The page should display results related to the keyword the user wrote.
+
+### User Story 5
+Feature: Refresh recommendations.
+
+Preconditions: Users must be logged in.
+
+Actors: Users
+
+Trigger: Users click refresh button in recommendation page. 
+
+Scenario: 
+1. The page displays another recommendation. The recommendation can include drinks which users have never tried before. 
+
+Acceptance Test: The web service should show recommendations which have never been shown. 
+
+### User Story 6
+Feature: Check the user’s reviews.
+
+Preconditions: Users must be logged in.
+
+Actors: Users
+
+Trigger: Users click the button ‘My Reviews’ button in the profile tab.
+
+Scenario:
+1. The page displays reviews the user worte.
+2. User clicks one of the reviews.
+3. The page redirects to the detailed review page.
+
+Acceptance Test: The page should show reviews written by the logged in user only.
+
+
+### User Story 7
+
+Feature : Read the detailed review.
+
+Preconditions: Users must be logged in
+
+Actors: Users
+
+Trigger: Users are in the detailed review page.
+
+Scenario:
+1. The page displays the review of the specific alcohol.
+2. Users can see the alcohol’s information including alcohol content, materials and so on, category to which the alcohol belongs, the writer, photo, and the content.
+3. When the user clicks the category, the page redirects to the category alcohol lists page.
+4. When the user clicks the alcohol, the page redirects to the alcohol review pages.
+
+Acceptance Test: The page should show correct review.
+
+## Overall UI and Storyboard
+
+
+
+https://ovenapp.io/view/fEwZ55A9Lj6S2uKqFFb3S3704AxOiP7Q/lMSKX
