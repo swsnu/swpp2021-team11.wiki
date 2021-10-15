@@ -36,6 +36,7 @@ Scenario:
 2. User clicks an answer and moves on to the next question.
 3. Repeat 1~2 until the user answers every question.
 4. The page shows the matching alcohol.
+
 Acceptance Test: User should get different results, based on the answers the user has chosen.
 
 ### User Story 2
