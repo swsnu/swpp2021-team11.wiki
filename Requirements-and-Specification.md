@@ -61,6 +61,8 @@ Acceptance Test: User account should be generated.
 ### User Story 3
 Feature: Login
 
+Preconditions: Users must not be log in.
+
 Actors: Users who want to use other features than testing
 
 Trigger: User clicks the login button in the profile tab.
