@@ -40,6 +40,41 @@ Scenario:
 Acceptance Test: User should get different results, based on the answers the user has chosen.
 
 ### User Story 2
+Feature: Sign up
+
+Preconditions: Users must not be log in. 
+
+Actors: Users
+
+Trigger: Users hit Sign up button.
+
+Scenario:
+1. The page displays username, password, and nickname form. 
+2. Users fill all the form. 
+3. Users hit the sign up button. 
+4. Users are redirected to main page, and user account is generated. 
+
+Exceptions: Users did not fill form correctly. 
+
+Acceptance Test: User account should be generated. 
+
+### User Story 3
+Feature: Login
+
+Actors: Users who want to use other features than testing
+
+Trigger: User clicks the login button in the profile tab.
+
+Scenario:
+1. The page displays id field, password field, sign in button and sign up button.
+2. The user fills out the fields and clicks on the sign in button.
+3. The user is logged in, and redirected to the main page.
+
+Exceptions: The user does not fill out the fields or write wrong id or password.
+
+Acceptance Test: If the user writes the correct id and password, the user should be logged in and redirected to the main page.
+
+### User Story 4
 Feature: Searching Reviews 1
 
 Preconditions: Users must be logged in.
@@ -58,7 +93,7 @@ Exceptions: The user is not logged in. The user clicks the search button without
 
 Acceptance Test : The correct reviews are shown by categories.
 
-### User Story 3
+### User Story 5
 Feature: Write Review
 
 Preconditions: Users must be logged in.
@@ -76,7 +111,7 @@ Scenario:
 Acceptance Test: If the user fills out all the necessary fields and clicks the ‘Confirm’ button, a review should be created based on what the user wrote.
 
 
-### User Story 4
+### User Story 6
 Feature: Searching Reviews 2
 
 Preconditions: Users must be logged in.
@@ -91,7 +126,7 @@ Scenario:
 
 Acceptance Test: The page should display results related to the keyword the user wrote.
 
-### User Story 5
+### User Story 7
 Feature: Refresh recommendations.
 
 Preconditions: Users must be logged in.
@@ -105,7 +140,7 @@ Scenario:
 
 Acceptance Test: The web service should show recommendations which have never been shown. 
 
-### User Story 6
+### User Story 8
 Feature: Check the user’s reviews.
 
 Preconditions: Users must be logged in.
@@ -122,7 +157,7 @@ Scenario:
 Acceptance Test: The page should show reviews written by the logged in user only.
 
 
-### User Story 7
+### User Story 9
 
 Feature : Read the detailed review.
 
