@@ -5,7 +5,7 @@ Traditional Korean Alcohol Recommendation Service
 
 ## Document Revision History
 
-Version 1.0 (2021/10/16)
+Version 1.1 (2021/10/25)
 
 ## Abstract
 In our web service, consumers who are interested in traditional liquor can get recommendations and share reviews about drinks. First, simple tests to get users' preference are provided to customers. Second, using machine learning, the web service gives recommendations. Third, users who have made an account for the web service can receive recommendations based on the user's history, they can also save recommendation results and rate the drinks. Finally, customers can post reviews about the drinks.
@@ -14,14 +14,16 @@ In our web service, consumers who are interested in traditional liquor can get r
 Basically, our web service targets everyone who is interested in traditional liquor. Our web service especially aims at people who want to try new kinds of alcohol which they have never tried before or who want to share their drinking experience with other users. 
 
 ## Competitive Landscape
-There are some existing recommendation services. However, there are problems for users to actually use. 
+There are severel websites that provide services for traditional alcohol lovers.
 
-1. It is only a one-time recommendation. 
-2. It is difficult to share your recommendations with others. Users should share their recommendations manually. 
-3. Failure to use modern techniques, including machine learning. 
-4. It recommends the more general category of alcohol, rather than aiming for traditional alcohol,  
+### thesool.com
+'thesool.com' has automatic recommendation feature. It asks about the user's taste and finds a matching product. Another feature is alcohol categorization. It is useful when looking up and searching alcohol.
 
-As a result, other services have failed to  provide a cohesive user experience. However, our service will be able to give a unified user experience. 
+### sooldamhwa.com
+'sooldamhwa.com' is a traditional alcohol store which has some good information about its products. 'sooldamhwa.com' evaluates the taste of the product and show the result with a figure chart. It also recommends some snacks that goes well with the product.
+
+Our service, Soolae, provides many features like many other services. On top of that, it records the user's taste and customize the recommendation system. Also, community feature enables users to discuss and post reviews more actively.
+ 
 
 ## User Story
 ### User Story 1
