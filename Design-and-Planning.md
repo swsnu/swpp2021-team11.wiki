@@ -88,3 +88,22 @@ Write Review page (/write-articles)
 |/api/test|test|||
 |/api/friend|friend|||||
 |/api/recommend|recommend||||
+
+
+# Testing Plan
+## Unit test
+All Units should be tested completely.
+- Django: Python unit test
+- React: Jest, Enzyme
+
+## Functionality Test
+All APIs should be tested completely.
+- Django: Python unit test
+- React: Jest, Enzyme
+
+Functionality Test will be performed at Sprint 4
+
+## Integrity Testing
+- Integrity Test: Travis CI
+
+Integrity Test will be performed at Sprint 5
