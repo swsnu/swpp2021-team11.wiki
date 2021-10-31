@@ -11,9 +11,10 @@
 ![models](https://user-images.githubusercontent.com/55188721/139577551-fc4c06f8-5131-4893-b5f5-bdb10cf4d699.png)
 
 # View
-## Header
+
 Title Bar
 - Will always contain our system logo and information
+
 Menu Bar
 - User can click the ‘search’  button -> redirect to the Search page
 - User can click ‘test’ -> redirect to the test page
@@ -29,7 +30,7 @@ Sign up page (/sign-up)
 
 Profile Page (/my-profile/)
 -	User can see their profile page that includes
-o	Their Favorites
+o	Their Favorites (/my-favorites)
 o	Their Reviews
 -	User will have access to settings
 
