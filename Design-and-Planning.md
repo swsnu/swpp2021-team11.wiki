@@ -79,11 +79,11 @@ Write Review page (/write-articles/)
 |------|-------------|---|---|---|------|
 |/api/user|show user profile|1|3||
 |/api/friend|friend|1|3|||
-|/api/alcohol|alcohol info|1|3||
+|/api/logout|logout|1|3|||
 |/api/signup|signup|2|3|||
 |/api/login|login|2|3||
-|/api/logout|logout|2|3|||
 |/api/review|write review|2|3|||
+|/api/alcohol|alcohol info|3|3||
 |/api/main|main page|4|3||
 |/api/alcohol/search|search|3|4||
 |/api/recommend|recommend|4|4||
