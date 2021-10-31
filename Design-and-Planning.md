@@ -52,7 +52,7 @@ Review page (/articles/)
 -	User can see the review regarding the specific alcohols
 -	User can click the write-review button and they will be redirected to the Write review page
 
-Write Review page (/write-articles)
+Write Review page (/write-articles/)
 -	User can write their review on the selected alcohol
 -	User will be redirected to the Review page after submitting
 
