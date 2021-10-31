@@ -74,3 +74,17 @@ Write Review page (/write-articles)
 |recommend|/api/recommend|O|||
 
 # Implementation Plan
+
+|Page||Feature|Difficulty|Time|Sprint|Asignee|
+|------|-------------|---|---|---|------|
+|Sign up|signup|||||
+|Log in|login||||
+|Log out|logout|||||
+|User Profile|show user profile||||
+|Get info of alcohol|alcohol info||||
+|Search alcohol|search||||
+|User review|write review|||||
+|Main page content|main page||||
+|Taste test|test|||
+|friend|friend|||||
+|recommend|recommend||||
