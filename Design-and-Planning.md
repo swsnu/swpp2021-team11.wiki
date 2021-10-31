@@ -77,14 +77,14 @@ Write Review page (/write-articles/)
 
 |Page|Feature|Difficulty|Sprint|Time|Asignee|
 |------|-------------|---|---|---|------|
-|/api/user|show user profile|1|3||
-|/api/friend|friend|1|3|||
-|/api/logout|logout|1|3|||
-|/api/signup|signup|2|3|||
-|/api/login|login|2|3||
-|/api/review|write review|2|3|||
-|/api/alcohol|alcohol info|3|3||
-|/api/main|main page|4|3||
+|/api/user|show user profile|1|3||윤성원|
+|/api/friend|friend|1|3||윤성원|
+|/api/logout|logout|1|3||Karimi|
+|/api/signup|signup|2|3||Karimi|
+|/api/login|login|2|3||Karimi|
+|/api/review|write review|2|3||윤성원|
+|/api/alcohol|alcohol info|3|3||홍수나|
+|/api/main|main page|4|3||박범규|
 |/api/alcohol/search|search|3|4||
 |/api/recommend|recommend|4|4||
 |/api/test|test page|3|4|
