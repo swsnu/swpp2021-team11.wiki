@@ -45,10 +45,10 @@ Recommendation Page (/rec/)
 -	User will see the alcohol recommendation of our system
 -	User will be asked to sign-up or log in for accessibility to further feature
 
-Searching (/search)
+Searching (/search/)
 -	User can see the Alcohol
 
-Review page (/articles)
+Review page (/articles/)
 -	User can see the review regarding the specific alcohols
 -	User can click the write-review button and they will be redirected to the Write review page
 
@@ -77,32 +77,14 @@ Write Review page (/write-articles)
 
 |Page|Feature|Difficulty|Time|Sprint|Asignee|
 |------|-------------|---|---|---|------|
-|Sign up|signup|||||
-|Log in|login||||
-|Log out|logout|||||
-|User Profile|show user profile||||
-|Get info of alcohol|alcohol info||||
-|Search alcohol|search||||
-|User review|write review|||||
-|Main page content|main page||||
-|Taste test|test|||
-|friend|friend|||||
-|recommend|recommend||||
-
-# Testing Plan
-## Unit test
-All Units should be tested completely.
-- Django: Python unit test
-- React: Jest, Enzyme
-
-## Functionality Test
-All APIs should be tested completely.
-- Django: Python unit test
-- React: Jest, Enzyme
-
-Functionality Test will be performed at Sprint 4
-
-## Integrity Testing
-- Integrity Test: Travis CI
-
-Integrity Test will be performed at Sprint 5
+|/api/signup|signup|||||
+|/api/login|login||||
+|/api/logout|logout|||||
+|/api/user|show user profile||||
+|/api/alcohol|alcohol info||||
+|/api/alcohol/search|search||||
+|/api/review|write review|||||
+|/api/main|main page||||
+|/api/test|test|||
+|/api/friend|friend|||||
+|/api/recommend|recommend||||
