@@ -75,7 +75,7 @@ Write Review page (/write-articles)
 
 # Implementation Plan
 
-|Page||Feature|Difficulty|Time|Sprint|Asignee|
+|Page|Feature|Difficulty|Time|Sprint|Asignee|
 |------|-------------|---|---|---|------|
 |Sign up|signup|||||
 |Log in|login||||
