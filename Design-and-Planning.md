@@ -29,7 +29,7 @@ Sign up page (/sign-up)
 
 Profile Page (/my-profile/)
 -	User can see their profile page that includes
-o	Their Favorites (/my-favorites)
+o	Their Favorites
 o	Their Reviews
 -	User will have access to settings
 
