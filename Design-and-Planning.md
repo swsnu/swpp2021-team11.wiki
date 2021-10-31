@@ -5,7 +5,7 @@
 2021-10-31 Initial Version
 
 # System Architecture
-![system](https://user-images.githubusercontent.com/62289118/139577148-b43e7ef7-4e15-414b-b7a9-ef798da6509b.png)
+![system](https://user-images.githubusercontent.com/62289118/139578352-a74deb43-1a17-425d-aa1a-45f4036eda4a.png)
 
 # Model
 ![models](https://user-images.githubusercontent.com/55188721/139577551-fc4c06f8-5131-4893-b5f5-bdb10cf4d699.png)
