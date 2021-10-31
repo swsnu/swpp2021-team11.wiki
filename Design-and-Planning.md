@@ -26,3 +26,5 @@
 |Taste test|/api/test|O|O|
 |friend|/api/friend|O|O|O|O|
 |recommend|/api/recommend|O|||
+
+# Implementation Plan
