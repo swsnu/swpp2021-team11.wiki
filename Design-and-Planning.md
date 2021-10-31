@@ -11,37 +11,46 @@
 ![models](https://user-images.githubusercontent.com/55188721/139577551-fc4c06f8-5131-4893-b5f5-bdb10cf4d699.png)
 
 # View
-Header
+## Header
 Title Bar
--	Will always contain our system logo and information
+- Will always contain our system logo and information
 Menu Bar
--	User can click the ‘search’  button -> redirect to the Search page
--	User can click ‘test’ -> redirect to the test page
--	User can click ‘profile’ -> redirect to their profile page
+- User can click the ‘search’  button -> redirect to the Search page
+- User can click ‘test’ -> redirect to the test page
+- User can click ‘profile’ -> redirect to their profile page
+
 Login page (/log-in/)
 -	Users can log in with a username and password
 -	They will be redirected to ‘Main page’ after logging in
+
 Sign up page (/sign-up)
 -	A simple login form 
 -	They will be redirected to the login page after signing up
+
 Profile Page (/my-profile/)
 -	User can see their profile page that includes
 o	Their Favorites (/my-favorites)
 o	Their Reviews
 -	User will have access to settings
+
 Main page (/main/)
 -	Refresh Recommendation Button
+
 Taste Test page (/taste-test/) or (/)
 -	It will be the first page users will be able to visit
 -	After they take the test they will be redirected to the recommendation page
+
 Recommendation Page (/rec/)
 -	User will see the alcohol recommendation of our system
 -	User will be asked to sign-up or log in for accessibility to further feature
+
 Searching (/search)
 -	User can see the Alcohol
+
 Review page (/articles)
 -	User can see the review regarding the specific alcohols
 -	User can click the write-review button and they will be redirected to the Write review page
+
 Write Review page (/write-articles)
 -	User can write their review on the selected alcohol
 -	User will be redirected to the Review page after submitting
