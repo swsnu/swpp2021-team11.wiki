@@ -77,17 +77,17 @@ Write Review page (/write-articles/)
 
 |Page|Feature|Difficulty|Time|Sprint|Asignee|
 |------|-------------|---|---|---|------|
-|/api/signup|signup|||||
-|/api/login|login||||
-|/api/logout|logout|||||
-|/api/user|show user profile||||
-|/api/alcohol|alcohol info||||
-|/api/alcohol/search|search||||
-|/api/review|write review|||||
-|/api/main|main page||||
-|/api/test|test|||
-|/api/friend|friend|||||
-|/api/recommend|recommend||||
+|/api/signup|signup|2|3|||
+|/api/login|login|2|3||
+|/api/logout|logout|2|3|||
+|/api/user|show user profile|1|3||
+|/api/alcohol|alcohol info|1|3||
+|/api/alcohol/search|search|3|4||
+|/api/review|write review|2||||
+|/api/main|main page|4|3||
+|/api/test|test|5|4|
+|/api/friend|friend|1|3|||
+|/api/recommend|recommend|4|4||
 
 
 # Testing Plan
