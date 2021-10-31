@@ -87,7 +87,8 @@ Write Review page (/write-articles/)
 |/api/main|main page|4|3||
 |/api/alcohol/search|search|3|4||
 |/api/recommend|recommend|4|4||
-|/api/test|test|5|4|
+|/api/test|test page|3|4|
+|/api/test|ml functions|5|5|
 
 # Testing Plan
 ## Unit test
