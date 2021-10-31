@@ -83,7 +83,7 @@ Write Review page (/write-articles/)
 |/api/user|show user profile|1|3||
 |/api/alcohol|alcohol info|1|3||
 |/api/alcohol/search|search|3|4||
-|/api/review|write review|2||||
+|/api/review|write review|2|3|||
 |/api/main|main page|4|3||
 |/api/test|test|5|4|
 |/api/friend|friend|1|3|||
