@@ -45,10 +45,10 @@ Recommendation Page (/rec/)
 -	User will see the alcohol recommendation of our system
 -	User will be asked to sign-up or log in for accessibility to further feature
 
-Searching (/search)
+Searching (/search/)
 -	User can see the Alcohol
 
-Review page (/articles)
+Review page (/articles/)
 -	User can see the review regarding the specific alcohols
 -	User can click the write-review button and they will be redirected to the Write review page
 
