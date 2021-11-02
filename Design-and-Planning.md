@@ -65,8 +65,8 @@ Write Review page (/write-articles/)
 |Log in|/api/login||O||
 |Log out|/api/logout||O|||
 |User Profile|/api/user|O||O|
-|Get info of alcohol|/api/drink|O|||
-|Search alcohol|/api/drink/search|O|||
+|Get info of alcohol|/api/alcohol|O|||
+|Search alcohol|/api/alcohol/search|O|||
 |User review|/api/review|O|O|O|O|
 |Main page content|/api/main|O|||
 |Taste test|/api/test|O|O|
