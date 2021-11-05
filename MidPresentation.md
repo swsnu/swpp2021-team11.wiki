@@ -1,6 +1,3 @@
-
-***
-
 ### We will try to deliver our service through a presentation as below:
 # Intro
 * A short introduction to the goal/problem of our service 
