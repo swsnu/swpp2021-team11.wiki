@@ -85,7 +85,7 @@ Write Review page (/write-articles/)
 |/api/review|write review|2|3||윤성원|
 |/api/alcohol|alcohol info|3|3||홍수나|
 |/api/main|main page|4|3||박범규|
-|/api/alcohol/search|search|3|4||
+|/api/alcohol/search|search|3|4|윤성원|
 |/api/recommend|recommend|4|4||
 |/api/test|test page|3|4|
 |/api/test|ml functions|5|5|
