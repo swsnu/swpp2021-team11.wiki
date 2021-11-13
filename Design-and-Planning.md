@@ -63,7 +63,7 @@ Write Review page (/write-articles/)
 |-----------|------------|:-:|:--:|:-:|:----:|
 |Sign up|/api/signup||O|||
 |Log in|/api/login||O||
-|Log out|/api/logout||O|||
+|Log out|/api/logout|**O**||||
 |User Profile|/api/user|O||O|
 |Get info of alcohol|/api/alcohol|O|||
 |Search alcohol|/api/alcohol/search|O|||
@@ -77,17 +77,18 @@ Write Review page (/write-articles/)
 
 |Page|Feature|Difficulty|Sprint|Time|Asignee|
 |------|-------------|---|---|---|------|
-|/api/user|show user profile|1|3||윤성원|
-|/api/friend|friend|1|3||윤성원|
+|/api/user|show user profile|1|**4**||**Karimi**|
+|/api/friend|friend|1|**4**||윤성원|
 |/api/logout|logout|1|3||Karimi|
 |/api/signup|signup|2|3||Karimi|
 |/api/login|login|2|3||Karimi|
-|/api/review|write review|2|3||윤성원|
+|/api/write-review|write review|2|3||박범규|
+|/api/review|Review list|2|3||**박범규**|
 |/api/alcohol|alcohol info|3|3||홍수나|
 |/api/main|main page|4|3||박범규|
-|/api/alcohol/search|search|3|4|윤성원|
-|/api/recommend|recommend|4|4||
-|/api/test|test page|3|4|
+|/api/alcohol/search|search|3|**3**||윤성원|
+|/api/recommend|recommend|4|4||**박범규**|
+|/api/test|test page|3|4||**홍수나**|
 |/api/test|ml functions|5|5|
 
 # Testing Plan
