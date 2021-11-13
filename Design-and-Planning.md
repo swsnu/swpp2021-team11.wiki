@@ -61,17 +61,45 @@ Write Review page (/write-articles/)
 
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |-----------|------------|:-:|:--:|:-:|:----:|
-|Sign up|/api/signup||O|||
-|Log in|/api/login||O||
-|Log out|/api/logout|**O**||||
-|User Profile|/api/user|O||O|
-|Get info of alcohol|/api/alcohol|O|||
-|Search alcohol|/api/alcohol/search|O|||
-|User review|/api/review|O|O|O|O|
-|Main page content|/api/main|O|||
-|Taste test|/api/test|O|O|
-|friend|/api/friend|O|O|O|O|
-|recommend|/api/recommend|O|||
+|Sign up|`/api/signup/`||O|||
+|Log in|`/api/signin/`||O||
+|Log out|`/api/signout/`||O|||
+|Get Category|`/api/category/`||O|||
+|Get Alcohol list in category|`/api/category/int:id/`||O|||
+|User Profile|`/api/user/int:id/`|O||O|
+|Get alcohol list|`/api/alcohol/`|O|||
+|Get info of specific alcohol|`/api/alcohol/int:id/`|O|||
+|Search alcohol|`/api/alcohol/search/`|O|||
+|User review list|`/api/review/`|O|O|||
+|Specific user review|`/api/review/`|O|||O|
+|Main page content|`/api/recommend/`|O|||
+|Taste test|`/api/test/`|O|O|
+|friend|`/api/friend/`|O|O|O|O|
+
+## `/api/signup/`
+### POST
+- request: `{'username': user_name, 'password': pass_word}`
+- return: `201` when successed. 
+
+## `/api/signin`
+### POST
+- request: `{'username': user_name, 'password': pass_word}`
+- return: `204` when successed. `401` when fail.
+
+## `/api/signout/`
+### GET
+- request: none
+- return: `204` when successed. `401` when fail. 
+
+## `/api/category/`
+### GET
+- request: none
+- return: `[{id: category_id, name: category_name} ... ]`
+
+## `/api/category/int:id`
+### GET
+- request: none
+- return: `{id: category_id, name: category_name, alcohol_list: [{id: alcohol_id, name: alcohol_name} ...]}`
 
 # Implementation Plan
 
