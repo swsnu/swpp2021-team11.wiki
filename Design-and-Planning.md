@@ -3,6 +3,7 @@
 # Document Revision History
 
 2021-10-31 Initial Version
+2021-11-13 v1.1
 
 # System Architecture
 ![system](https://user-images.githubusercontent.com/62289118/139578352-a74deb43-1a17-425d-aa1a-45f4036eda4a.png)
