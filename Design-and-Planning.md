@@ -8,7 +8,7 @@
 ![system](https://user-images.githubusercontent.com/62289118/139578352-a74deb43-1a17-425d-aa1a-45f4036eda4a.png)
 
 # Model
-![models](https://user-images.githubusercontent.com/55188721/139577551-fc4c06f8-5131-4893-b5f5-bdb10cf4d699.png)
+![test](https://user-images.githubusercontent.com/62289118/141611448-fa577b1d-900b-4935-a664-9f9277da748b.png)
 
 # View
 
