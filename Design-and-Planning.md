@@ -63,8 +63,8 @@ Write Review page (/write-articles/)
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |-----------|------------|:-:|:--:|:-:|:----:|
 |Sign up|`/api/signup/`||O|||
-|Log in|`/api/signin/`||O||
-|Log out|`/api/signout/`||O|||
+|Sign in|`/api/signin/`||O||
+|Sign out|`/api/signout/`|**O**||||
 |Get Category|`/api/category/`||O|||
 |Get Alcohol list in category|`/api/category/int:id/`||O|||
 |User Profile|`/api/user/int:id/`|O||O|
@@ -106,7 +106,7 @@ Write Review page (/write-articles/)
 
 |Page|Feature|Difficulty|Sprint|Time|Asignee|
 |------|-------------|---|---|---|------|
-|/api/user|show user profile|1|**4**||**Karimi**|
+|/api/user|show user profile|1|**4**||**박범규**|
 |/api/friend|friend|1|**4**||윤성원|
 |/api/logout|logout|1|3||Karimi|
 |/api/signup|signup|2|3||Karimi|
