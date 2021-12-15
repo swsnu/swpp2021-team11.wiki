@@ -96,3 +96,21 @@ Use GET request. It makes recommendation about <int:user_id>.
 access `http://api.fkr.kr:8081/recommend/13`
 
 output : `{"index" : "index": [133, 196, 232, 197, 221]}`
+
+## `/test/<int:user_id>/<int:question_index>`
+
+It returns `question_index`th question.
+
+access `http://api.fkr.kr:8081/13/1`
+output: `{
+    "question": "오늘은 어떤 술이 필요하신가요?",
+    "answer": [
+        "가볍게 혼자 마실 술",
+        "친구들과 떠들며 즐겁게 마실 술",
+        "분위기 잡고 마실 술"
+    ]
+}`
+
+## `/test/<int:user_id>/<int:question_index>/<int:answer_index>`
+
+It records which answer user select. 
