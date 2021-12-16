@@ -1,20 +1,3 @@
-# Question List
-## For manual filtering
-1. 술의 도수
-1. 가격
-
-## Machine Learning
-1. 술의 flavor
-- 단맛
-- 쓴맛
-- 신맛
-2. 분위기
-3. 기분
-4. MBTI ~~~형 사람
-5. 계절
-6. (좋아하는) 색상
-7. 라벨 색상
-
 # How to Use Recommendation API
 
 ## PATH
