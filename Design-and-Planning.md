@@ -63,8 +63,8 @@ Write Review page (/write-articles/)
 |Description|API endpoint|GET|POST|PUT|DELETE|
 |-----------|------------|:-:|:--:|:-:|:----:|
 |Sign up|`/api/signup/`||O|||
-|**Sign in**|`/api/signin/`||O||
-|**Sign out**|`/api/signout/`|**O**||||
+|Sign in|`/api/signin/`||O||
+|Sign out|`/api/signout/`|O||||
 |Get Category|`/api/category/`||O|||
 |Get Alcohol list in category|`/api/category/int:id/`||O|||
 |User Profile|`/api/user/int:id/`|O||O|
